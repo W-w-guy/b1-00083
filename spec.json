@@ -1,0 +1,95 @@
+{
+ "code": "00083",
+ "diff": "hard",
+ "price": 7410,
+ "ref": 9500,
+ "prefix": "PK-3-",
+ "unit": 1,
+ "industry": "塑料包装制品",
+ "company": "青禾包装制品有限公司",
+ "company_en": "Qinghe Packaging Products Co., Ltd.",
+ "dim1_key": "material",
+ "dim1_zh": "材质",
+ "dim1_en": "Material",
+ "dim1": [
+  [
+   "PP",
+   "PP"
+  ],
+  [
+   "PE",
+   "PE"
+  ],
+  [
+   "PET",
+   "PET"
+  ],
+  [
+   "ABS",
+   "ABS"
+  ]
+ ],
+ "dim2_key": "capacity",
+ "dim2_zh": "容量",
+ "dim2_en": "Capacity",
+ "dim2": [
+  [
+   "100-250ml",
+   "100-250 ml"
+  ],
+  [
+   "251-500ml",
+   "251-500 ml"
+  ],
+  [
+   "501-1000ml",
+   "501-1000 ml"
+  ],
+  [
+   "1001-1500ml",
+   "1001-1500 ml"
+  ],
+  [
+   "1501-2000ml",
+   "1501-2000 ml"
+  ]
+ ],
+ "nouns": [
+  [
+   "圆形容器",
+   "Round Container"
+  ],
+  [
+   "方形容器",
+   "Square Container"
+  ],
+  [
+   "密封罐",
+   "Sealed Jar"
+  ],
+  [
+   "提手桶",
+   "Handle Bucket"
+  ],
+  [
+   "广口瓶",
+   "Wide-mouth Bottle"
+  ],
+  [
+   "酱料杯",
+   "Sauce Cup"
+  ]
+ ],
+ "topic": "一家塑料包装制品企业的官网——参数表、材质（4 类：PP/PE/PET/ABS）与容量（5 档：100~2000 ml）筛选、中英双语与询价表单。",
+ "topic_en": "A plastic packaging manufacturer website: spec table, material (PP/PE/PET/ABS) and capacity (100-2000 ml) filters, bilingual UI and an inquiry form.",
+ "keywords": [
+  "塑料包装制品",
+  "圆形容器",
+  "方形容器",
+  "密封罐",
+  "提手桶",
+  "广口瓶",
+  "酱料杯"
+ ],
+ "pid": "8362"
+}

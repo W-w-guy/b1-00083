@@ -1,0 +1,49 @@
+{
+ "code": "00083",
+ "scene": "企业官网",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "困难",
+ "pid": "8362",
+ "title": "B1 Visual Coding 网站开发·企业官网·困难·#00083",
+ "topic": "一家塑料包装制品企业的官网——参数表、材质（4 类：PP/PE/PET/ABS）与容量（5 档：100~2000 ml）筛选、中英双语与询价表单。",
+ "topic_en": "A plastic packaging manufacturer website: spec table, material (PP/PE/PET/ABS) and capacity (100-2000 ml) filters, bilingual UI and an inquiry form.",
+ "company": "青禾包装制品有限公司",
+ "industry": "塑料包装制品",
+ "rubric_count": 24,
+ "rubric_split": {
+  "视觉": 6,
+  "功能": 12,
+  "定量": 6
+ },
+ "func_points": [
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08",
+  "F09",
+  "F10",
+  "F11"
+ ],
+ "keywords": [
+  "塑料包装制品",
+  "圆形容器",
+  "方形容器",
+  "密封罐",
+  "提手桶",
+  "广口瓶",
+  "酱料杯"
+ ],
+ "data_rows": 24,
+ "data_fields": [
+  "code",
+  "name",
+  "f1",
+  "f2",
+  "price_fen",
+  "on_sale"
+ ]
+}

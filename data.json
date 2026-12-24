@@ -1,0 +1,194 @@
+[
+ {
+  "code": "PK-3-101",
+  "name": "PP 圆形容器 100-250ml",
+  "f1": "PP",
+  "f2": "100-250ml",
+  "price_fen": 800,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-102",
+  "name": "PP 方形容器 251-500ml",
+  "f1": "PP",
+  "f2": "251-500ml",
+  "price_fen": 9113,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-103",
+  "name": "PP 密封罐 501-1000ml",
+  "f1": "PP",
+  "f2": "501-1000ml",
+  "price_fen": 8426,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-104",
+  "name": "PP 提手桶 1001-1500ml",
+  "f1": "PP",
+  "f2": "1001-1500ml",
+  "price_fen": 7739,
+  "on_sale": false
+ },
+ {
+  "code": "PK-3-105",
+  "name": "PE 广口瓶 100-250ml",
+  "f1": "PE",
+  "f2": "100-250ml",
+  "price_fen": 7052,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-106",
+  "name": "PE 酱料杯 251-500ml",
+  "f1": "PE",
+  "f2": "251-500ml",
+  "price_fen": 6365,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-107",
+  "name": "PE 圆形容器 501-1000ml",
+  "f1": "PE",
+  "f2": "501-1000ml",
+  "price_fen": 5678,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-108",
+  "name": "PE 方形容器 1001-1500ml",
+  "f1": "PE",
+  "f2": "1001-1500ml",
+  "price_fen": 4900,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-109",
+  "name": "PE 密封罐 1501-2000ml",
+  "f1": "PE",
+  "f2": "1501-2000ml",
+  "price_fen": 4213,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-110",
+  "name": "PET 提手桶 100-250ml",
+  "f1": "PET",
+  "f2": "100-250ml",
+  "price_fen": 3526,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-111",
+  "name": "PET 广口瓶 251-500ml",
+  "f1": "PET",
+  "f2": "251-500ml",
+  "price_fen": 2839,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-112",
+  "name": "PET 酱料杯 501-1000ml",
+  "f1": "PET",
+  "f2": "501-1000ml",
+  "price_fen": 2152,
+  "on_sale": false
+ },
+ {
+  "code": "PK-3-113",
+  "name": "PET 圆形容器 1001-1500ml",
+  "f1": "PET",
+  "f2": "1001-1500ml",
+  "price_fen": 1465,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-114",
+  "name": "PET 方形容器 1501-2000ml",
+  "f1": "PET",
+  "f2": "1501-2000ml",
+  "price_fen": 9778,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-115",
+  "name": "ABS 密封罐 251-500ml",
+  "f1": "ABS",
+  "f2": "251-500ml",
+  "price_fen": 9000,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-116",
+  "name": "ABS 提手桶 501-1000ml",
+  "f1": "ABS",
+  "f2": "501-1000ml",
+  "price_fen": 8313,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-117",
+  "name": "ABS 广口瓶 1001-1500ml",
+  "f1": "ABS",
+  "f2": "1001-1500ml",
+  "price_fen": 7626,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-118",
+  "name": "ABS 酱料杯 1501-2000ml",
+  "f1": "ABS",
+  "f2": "1501-2000ml",
+  "price_fen": 6939,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-119",
+  "name": "PP 圆形容器 100-250ml",
+  "f1": "PP",
+  "f2": "100-250ml",
+  "price_fen": 6252,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-120",
+  "name": "PP 方形容器 251-500ml",
+  "f1": "PP",
+  "f2": "251-500ml",
+  "price_fen": 5565,
+  "on_sale": false
+ },
+ {
+  "code": "PK-3-121",
+  "name": "PP 密封罐 501-1000ml",
+  "f1": "PP",
+  "f2": "501-1000ml",
+  "price_fen": 4878,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-122",
+  "name": "PP 提手桶 1001-1500ml",
+  "f1": "PP",
+  "f2": "1001-1500ml",
+  "price_fen": 4100,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-123",
+  "name": "PE 广口瓶 100-250ml",
+  "f1": "PE",
+  "f2": "100-250ml",
+  "price_fen": 3413,
+  "on_sale": true
+ },
+ {
+  "code": "PK-3-124",
+  "name": "PE 酱料杯 251-500ml",
+  "f1": "PE",
+  "f2": "251-500ml",
+  "price_fen": 2726,
+  "on_sale": true
+ }
+]
