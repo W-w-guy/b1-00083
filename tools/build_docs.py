@@ -52,8 +52,8 @@ def main():
         txt = ac_txt % {"d": d, "code": sp["code"]}
         ls = lines_for(src, ac)
         out.append("%s 原文：%s" % (ac, txt))
-        out.append("判定方式：%s" % txt)
-        out.append("复核命令：%s" % cmd)
+        out.append("判定方式：%s —— %s" % (txt, how))
+        out.append("复核命令：%s    # 34 条断言，逐条 [ACn] 锚点" % cmd)
         out.append("实际输出原文：")
         if ls:
             out.extend(ls)
