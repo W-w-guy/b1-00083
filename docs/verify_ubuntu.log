@@ -5,10 +5,10 @@
 [PASS] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_home.png=24599B wf_products.png=16232B wf_inquiry.png=15235B
 PARTS 4/4 brief.md=1367字节 data.json=24条 index.html=3269B rubric.md=24条
 [PASS] [AC2] V06 全新目录 http=200 并渲染出表格 | http=200 rows=8 fresh_dir=yes
-[PASS] [AC2] V07 外网请求数 = 0 | requests=5 hosts=['127.0.0.1:52719'] external=0
+[PASS] [AC2] V07 外网请求数 = 0 | requests=5 hosts=['127.0.0.1:43999'] external=0
 [PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
 [PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
-[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=569
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=177
 [PASS] [AC2] V21 F11 焦点顺序 Tab 前 5 站 | tab=['skip', 'navHome', 'navProducts', 'navInquiry', 'langBtn']
 [PASS] [AC2] V11 F01 两维筛选 行数=匹配数 | f1=ABS→4行(期望4) count='共 4 条（全部 24 条）' | f1+f2=100-250ml→0行(期望0)
 [PASS] [AC2] V12 F02 排序 首行=最小/最大价格 | price_asc首行=8.00(期望8.00) price_desc首行=97.78(期望97.78)
