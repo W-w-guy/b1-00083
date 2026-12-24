@@ -10,7 +10,7 @@ DIFF_ZH = {"hard": "困难", "expert": "专家"}
 ACS = [
     ("AC1", "一道完整的「企业官网·Visual Coding 网站开发·%(d)s」题：原始需求、输入素材、参考成品、rubric 四部分齐全，放一个目录/仓库。",
      "python tools/verify.py",
-     "对交付目录做清单断言：brief.md ≥800 字（R1→R3 三轮、11 条功能点 F01~F11）；data.json 24 条 × 6 字段 code/name/f1/f2/price_fen/on_sale；rubric.md 24 条 Q-01..Q-24；reference/ 四文件非空；wireframes/ 三张 PNG ≥5KB。路径二：把包复制到全新临时目录再起服务（见 AC2 V06），四部分在干净目录里都在。"),
+     "对交付目录做清单断言：brief.md ≥800 字（R1→R3 三轮、11 条功能点 F01~F11）；data.json 24 条 × 6 字段 code/name/f1/f2/price_fen/on_sale；rubric.md 24 条 Q-01..Q-24；reference/ 四文件非空；wireframes/ 三张 PNG ≥5KB。路径二：把包复制到全新临时目录再起服务，四部分在干净目录里都在。"),
     ("AC2", "参考成品能在干净环境启动运行，与原始需求逐条对应，达可交付水准。",
      "python tools/verify.py",
      "把包复制到全新临时目录起 http 服务（python3 标准库），Playwright 真开浏览器：http=200 首屏渲染、外网请求 0（只 127.0.0.1）、console 报错 0、375px 无横向滚动（scrollWidth ≤ 375）、可交互 ≤2000ms；再把 brief.md 的 11 条功能点逐条真点一遍：F01 两维筛选、F02 排序、F03 双语、F04 URL 同步、F05 分页、F06 下架禁选、F07 表单校验、F08 回执号、F09 空态、F10 回车搜索、F11 焦点顺序。路径二：断言独立性来自两层——磁盘/JSON 依据（data.json 独立过滤）vs 浏览器 DOM 读数（行数、价格、disabled、location.search）。"),

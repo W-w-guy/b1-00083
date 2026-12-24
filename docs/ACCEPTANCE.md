@@ -5,7 +5,7 @@
 【验收证据（四元组）】
 
 AC1 原文：一道完整的「企业官网·Visual Coding 网站开发·困难」题：原始需求、输入素材、参考成品、rubric 四部分齐全，放一个目录/仓库。
-判定方式：一道完整的「企业官网·Visual Coding 网站开发·困难」题：原始需求、输入素材、参考成品、rubric 四部分齐全，放一个目录/仓库。 —— 对交付目录做清单断言：brief.md ≥800 字（R1→R3 三轮、11 条功能点 F01~F11）；data.json 24 条 × 6 字段 code/name/f1/f2/price_fen/on_sale；rubric.md 24 条 Q-01..Q-24；reference/ 四文件非空；wireframes/ 三张 PNG ≥5KB。路径二：把包复制到全新临时目录再起服务（见 AC2 V06），四部分在干净目录里都在。
+判定方式：一道完整的「企业官网·Visual Coding 网站开发·困难」题：原始需求、输入素材、参考成品、rubric 四部分齐全，放一个目录/仓库。 —— 对交付目录做清单断言：brief.md ≥800 字（R1→R3 三轮、11 条功能点 F01~F11）；data.json 24 条 × 6 字段 code/name/f1/f2/price_fen/on_sale；rubric.md 24 条 Q-01..Q-24；reference/ 四文件非空；wireframes/ 三张 PNG ≥5KB。路径二：把包复制到全新临时目录再起服务，四部分在干净目录里都在。
 复核命令：python tools/verify.py    # 34 条断言，逐条 [ACn] 锚点
 实际输出原文：
 [PASS] [AC1] V01 brief.md 存在且 ≥800 字 | brief.md=1367 字
